@@ -15,7 +15,7 @@
 
 ---
 
-Frontend developer with commercial experience at ONY — one of Russia's leading design agencies. I build SSR/SPA applications with a focus on performance, clean architecture, and real business outcomes.
+Frontend developer with commercial experience at ONY — one of leading design agencies. I build SSR/SPA applications with a focus on performance, clean architecture, and real business outcomes.
 
 My background in account management across digital agencies (Yandex, Avito, VTB, X5 projects) gives me an edge in understanding product goals and working across design, product, and dev teams.
 
